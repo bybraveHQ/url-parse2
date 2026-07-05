@@ -1,0 +1,64 @@
+{
+  "name": "@bybrave/url-parse2",
+  "version": "2.0.0",
+  "description": "Maintained fork of url-parse — small-footprint URL parser with the Unicode hostname SSRF differential (GHSA-9pv6-g64m-xhrq) fixed, ESM, and bundled TypeScript types",
+  "main": "index.js",
+  "module": "index.mjs",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.mjs",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test-types": "tsc --noEmit --strict test/type-declarations.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bybraveHQ/url-parse2.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bybraveHQ/url-parse2/issues"
+  },
+  "homepage": "https://github.com/bybraveHQ/url-parse2#readme",
+  "keywords": [
+    "url",
+    "parse",
+    "parser",
+    "uri",
+    "query",
+    "querystring",
+    "ssrf",
+    "security",
+    "hostname",
+    "searchparams",
+    "typescript",
+    "esm"
+  ],
+  "author": "bybrave (https://github.com/bybraveHQ)",
+  "contributors": [
+    "Arnout Kazemier (author of the original url-parse)"
+  ],
+  "license": "MIT",
+  "funding": "https://ko-fi.com/bybrave",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "querystringify": "^2.1.1",
+    "requires-port": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  }
+}
