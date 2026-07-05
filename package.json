@@ -1,6 +1,6 @@
 {
   "name": "@bybrave/url-parse2",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Maintained fork of url-parse — small-footprint URL parser with the Unicode hostname SSRF differential (GHSA-9pv6-g64m-xhrq) fixed, ESM, and bundled TypeScript types",
   "main": "index.js",
   "module": "index.mjs",
