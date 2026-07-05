@@ -60,8 +60,16 @@ Replace the dependency and the import — the parser behaves the same, with two 
 
 Everything else — properties, `.set()`, `.toString()`, the query parser (`querystringify`) — is unchanged.
 
-## License
+## Support
 
-[MIT](LICENSE). Original © Unshift.io, Arnout Kazemier and contributors; maintained fork © bybrave.
+If this package saves you time, you can support maintenance:
 
-If this fork saved you a migration, you can [support the work on Ko-fi](https://ko-fi.com/bybrave).
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-buy%20me%20a%20coffee-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/bybrave)
+[![Bitcoin](https://img.shields.io/badge/Bitcoin-BTC-F7931A?logo=bitcoin&logoColor=white)](#support)
+
+Bitcoin (BTC): `bc1q37557q5jpeaxqydzwvf3jgj7zhnfpn2td3q40q`
+
+## Credits & license
+
+MIT, same as the original — see [LICENSE](./LICENSE).
+Based on [url-parse](https://github.com/unshiftio/url-parse) by Arnout Kazemier and contributors.
